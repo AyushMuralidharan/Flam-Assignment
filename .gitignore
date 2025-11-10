@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.build/
+.dist/
+
+# Virtual env
+.venv/
+venv/
+ENV/
+
+# macOS
+.DS_Store
+
+# SQLite artifacts
+*.db
+*.db-shm
+*.db-wal
+
+# App data
+.queuectl/
+
+# Logs
+*.log
+
